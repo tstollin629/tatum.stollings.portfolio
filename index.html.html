@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tatum Stollings | Business Management at Eastern Michigan University</title>
+<meta name="description" content="Tatum Stollings is a Business Management major at Eastern Michigan University's College of Business, interested in brand management, digital marketing, social media strategy and PR.">
+<style>
+:root{
+  --white:#ffffff; --cream:#fbf6ef; --blush:#fbe4ea; --pink:#f4b8c8; --rose:#b8476a;
+  --ink:#3b2830; --muted:#6f5a62; --line:#ecd9df;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+a{color:var(--rose)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:12px}
+.lede{color:var(--muted);max-width:56ch;margin-bottom:40px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-weight:700;text-decoration:none;color:var(--ink);font-size:1.15rem}
+nav ul{display:flex;gap:22px;list-style:none;padding:0}
+nav ul a{text-decoration:none;color:var(--muted);font-size:.95rem}
+nav ul a:hover{color:var(--rose)}
+@media(max-width:700px){nav ul{gap:14px}nav ul a{font-size:.85rem}nav ul li:nth-child(n+5){display:none}}
+
+/* hero */
+.hero{background:var(--cream);padding:96px 0 104px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(3rem,9vw,6rem);letter-spacing:-.02em}
+.hero h1 span{display:inline-block;background:linear-gradient(transparent 62%,var(--pink) 62% 92%,transparent 92%)}
+.hero p.tag{font-size:1.2rem;color:var(--muted);max-width:34ch;margin:24px 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.98rem;transition:transform .2s,background .2s;border:2px solid var(--rose)}
+.btn.primary{background:var(--rose);color:#fff}
+.btn.primary:hover{background:#9c3a59;transform:translateY(-2px)}
+.btn.ghost{color:var(--rose);background:transparent}
+.btn.ghost:hover{background:var(--blush)}
+.card-id{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 14px 40px rgba(184,71,106,.12);transform:rotate(1.5deg)}
+.card-id .mono{width:84px;height:84px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-family:var(--serif);font-size:2rem;font-weight:700;color:var(--ink);margin-bottom:16px}
+.card-id h3{font-size:1.25rem}
+.card-id p{color:var(--muted);font-size:.95rem;margin-top:6px}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.card-id{max-width:340px;transform:none}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p+p{margin-top:16px}
+.facts{background:var(--cream);border-radius:20px;padding:28px}
+.facts dl{display:grid;gap:16px}
+.facts dt{font-weight:700;font-size:.9rem;color:var(--rose)}
+.facts dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{background:var(--blush);border-radius:999px;padding:5px 14px;font-size:.92rem}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+
+/* experience */
+.alt{background:var(--cream)}
+.timeline{border-left:3px solid var(--pink);padding-left:28px;display:grid;gap:32px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-38px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--rose);border:3px solid var(--cream)}
+.job h3{font-size:1.35rem}
+.job .meta{color:var(--muted);font-size:.95rem;margin:2px 0 10px}
+.job ul{padding-left:20px}
+.job li+li{margin-top:4px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.skill{background:var(--cream);border-radius:16px;padding:22px}
+.skill h3{font-size:1.1rem;margin-bottom:6px}
+.skill p{color:var(--muted);font-size:.95rem}
+.level{display:inline-block;margin-top:12px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.82rem;color:var(--rose);font-weight:600}
+
+/* portfolio */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.project{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.project:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(184,71,106,.14)}
+.thumb{height:140px;display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem;color:var(--ink);background:var(--blush)}
+.project:nth-child(2) .thumb{background:var(--pink)}
+.project:nth-child(3) .thumb{background:var(--cream)}
+.project div.body{padding:20px 22px 24px}
+.project h3{font-size:1.15rem;margin-bottom:6px}
+.project p{color:var(--muted);font-size:.95rem}
+.status{display:inline-block;margin-top:12px;font-size:.82rem;font-weight:600;color:var(--rose)}
+
+/* contact */
+.contact{text-align:center}
+.contact .lede{margin-inline:auto}
+.contact .btns{justify-content:center}
+.copied{min-height:1.5em;margin-top:14px;color:var(--rose);font-weight:600;font-size:.95rem}
+footer{background:var(--ink);color:#f3e6ea;text-align:center;padding:28px 24px;font-size:.9rem}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn,.project{transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Tatum Stollings</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1><span>Tatum</span> Stollings</h1>
+      <p class="tag">Business Management freshman passionate about learning, and about growing with the brands I work for.</p>
+      <div class="btns">
+        <a class="btn primary" href="resume.pdf" download>Download resume</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="card-id" aria-label="Quick facts">
+      <div class="mono" aria-hidden="true">TS</div>
+      <h3>Eastern Michigan University</h3>
+      <p>College of Business<br>BBA, Business Management<br>Class of May 2030</p>
+    </aside>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="reveal">About me</h2>
+    <div class="about">
+      <div class="reveal">
+        <p>I'm a first-year Business Management student at Eastern Michigan University's College of Business. I like figuring out why people choose one brand over another, and how a good story, a clear message and the right channel can change that choice.</p>
+        <p>Before college I led teams and organizations, which taught me that good marketing starts with listening and good communication. Now I'm building the skills to turn that into a career in brand, digital and communications work.</p>
+      </div>
+      <div class="facts reveal">
+        <dl>
+          <div><dt>Studying</dt><dd>BBA in Business Management, graduating May 2030</dd></div>
+          <div><dt>Interested in</dt>
+            <dd><div class="chips">
+              <span class="chip">Brand management</span><span class="chip">Digital marketing</span>
+              <span class="chip">Social media strategy</span><span class="chip">PR &amp; communications</span>
+            </div></dd></div>
+          <div><dt>Looking for</dt><dd>Marketing and business internships, campus projects and mentors</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2 class="reveal">Experience</h2>
+    <p class="lede reveal">Leadership roles where I managed people, ran meetings and spoke for a group.</p>
+    <div class="timeline">
+      <article class="job reveal">
+        <h3>Supervisor, Phoenix Theatres</h3>
+        <p class="meta">Customer service and team leadership</p>
+        <ul>
+          <li>Lead and support a team of theatre staff during busy shifts</li>
+          <li>Keep guest experience high by resolving issues quickly and professionally</li>
+          <li>Help train new team members and keep daily operations on schedule</li>
+        </ul>
+      </article>
+      <article class="job reveal">
+        <h3>President, FFA</h3>
+        <p class="meta">2026</p>
+        <ul>
+          <li>Ran chapter meetings and set goals for members</li>
+          <li>Planned events and represented the chapter to the community</li>
+        </ul>
+      </article>
+      <article class="job reveal">
+        <h3>Secretary, National Honor Society</h3>
+        <p class="meta">2026</p>
+        <ul>
+          <li>Kept accurate records and communicated updates to members</li>
+          <li>Supported service projects and chapter organization</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="reveal">Skills</h2>
+    <p class="lede reveal">The tools I'm using and building on as I move through my business management program.</p>
+    <div class="skills">
+      <div class="skill reveal"><h3>Canva</h3><p>Designing flyers, social posts and simple brand graphics.</p><span class="level">Building</span></div>
+      <div class="skill reveal"><h3>Google Analytics</h3><p>Reading traffic and audience data to see what works.</p><span class="level">Learning</span></div>
+      <div class="skill reveal"><h3>Excel</h3><p>Organizing data and tracking results.</p><span class="level">Building</span></div>
+      <div class="skill reveal"><h3>PowerPoint</h3><p>Turning ideas into clear, persuasive presentations.</p><span class="level">Building</span></div>
+      <div class="skill reveal"><h3>Leadership</h3><p>Supervising teams and running organizations.</p><span class="level">Experienced</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="alt">
+  <div class="wrap">
+    <h2 class="reveal">Portfolio</h2>
+    <p class="lede reveal">Projects I'm working on. Each one will link to the finished work as it's completed.</p>
+    <div class="projects">
+      <article class="project reveal">
+        <div class="thumb">Event promotion</div>
+        <div class="body"><h3>Chapter event campaign</h3><p>Flyers and social posts to promote a student organization event, with attendance as the measure of success.</p><span class="status">In progress</span></div>
+      </article>
+      <article class="project reveal">
+        <div class="thumb">Social media</div>
+        <div class="body"><h3>Social content plan</h3><p>A one-month posting calendar for a student group, tracking which posts get the most engagement.</p><span class="status">Coming soon</span></div>
+      </article>
+      <article class="project reveal">
+        <div class="thumb">Brand study</div>
+        <div class="body"><h3>Brand breakdown</h3><p>A short analysis of how a favorite brand positions itself, who it talks to and why it works.</p><span class="status">Coming soon</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="reveal">Let's connect</h2>
+    <p class="lede reveal">I'm open to internships, campus opportunities and advice from people working in marketing.</p>
+    <div class="btns reveal">
+      <a class="btn primary" href="mailto:tstollin@emich.edu">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/TatumStollings" target="_blank" rel="noopener">LinkedIn</a>
+      <button class="btn ghost" id="copy" type="button" style="font:inherit;font-weight:600;cursor:pointer">Copy email</button>
+    </div>
+    <p class="copied" id="msg" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<footer>&copy; <span id="yr">2026</span> Tatum Stollings &middot; Eastern Michigan University</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+var els = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.15 });
+  els.forEach(function (el) { io.observe(el); });
+} else {
+  els.forEach(function (el) { el.classList.add('in'); });
+}
+
+document.getElementById('copy').addEventListener('click', function () {
+  var msg = document.getElementById('msg'), email = 'tstollin@emich.edu';
+  function done(ok) { msg.textContent = ok ? 'Email copied to clipboard.' : 'Copy failed. My email is ' + email; }
+  if (navigator.clipboard) { navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(false); }); }
+  else { done(false); }
+});
+</script>
+</body>
+</html>
